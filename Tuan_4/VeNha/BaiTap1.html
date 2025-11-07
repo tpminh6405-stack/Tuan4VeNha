@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Hiệu ứng hover chữ Khoa CNTTKD</title>
+<style>
+  body {
+    height: 100vh; /* chiếm toàn màn hình */
+    margin: 0;
+    display: flex;
+    justify-content: center; /* căn giữa ngang */
+    align-items: center; /* căn giữa dọc */
+    background-color: #f0f0f0; /* màu nền trang */
+  }
+
+  .text-hover {
+    display: inline-block;
+    background-color: blue; /* màu nền ban đầu */
+    color: white;
+    font-size: 20px; /* kích thước chữ ban đầu */
+    padding: 10px 20px;
+    transition: all 0.6s ease; /* hiệu ứng mượt */
+    transform: matrix(1, 0, 0, 1, 0, 0); /* trạng thái ban đầu */
+    border-radius: 10px;
+  }
+
+  .text-hover:hover {
+    background-color: red; /* nền đỏ khi hover */
+    font-size: 50px; /* phóng to chữ */
+    transform: matrix(1.4, -0.54, 0.54, 1.4, 0, 0); /* hiệu ứng biến dạng */
+  }
+</style>
+</head>
+<body>
+
+<h1 class="text-hover">Khoa CNTTKD</h1>
+
+</body>
+</html>

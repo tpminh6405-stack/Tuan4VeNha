@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Hiệu ứng Pop-up + Nghiêng chữ Khoa CNTTKD</title>
+
+<!-- 🌟 Gọi Animate.css -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+<style>
+  body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+  }
+
+  .text-hover {
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.7s cubic-bezier(0.25, 1.5, 0.5, 1); /* mượt + bật */
+    transform: scale(1) rotate(0deg); /* ban đầu */
+  }
+
+  /* Khi hover: pop-up + nghiêng */
+  .text-hover:hover {
+    background-color: red;
+    font-size: 50px;
+    transform: scale(1.4) rotate(-10deg); /* phóng to + nghiêng nhẹ */
+    animation: bounceIn 0.6s ease; /* hiệu ứng pop mềm */
+  }
+</style>
+</head>
+<body>
+
+<h1 class="text-hover animate__animated">Khoa CNTTKD</h1>
+
+</body>
+</html>
